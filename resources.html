@@ -7,7 +7,8 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<nav><a href="./">Home</a><a href="research.html">Research</a><a class="active" href="resources.html">Resources</a></nav>
+<header class="band"><div class="wrap"><a class="name" href="./">Thaís Lima Felipe</a><nav><a href="./">Home</a><a href="research.html">Research</a><a href="cv.html">CV</a><a class="active" href="resources.html">Resources</a></nav></div></header>
+<main class="wrap">
 
 <h1>Resources</h1>
 <p>Code I wrote for my own research that may be useful to others working with Brazilian court data. No personal data is distributed here.</p>
@@ -23,10 +24,11 @@
 
 <div class="item">
   <div class="title">São Paulo State Court: districts, forums and courts</div>
-  <div class="meta">Code available soon; dataset to be released upon completion of my dissertation</div>
+  <div class="meta">Code available soon; dataset to be released upon completion of my PhD thesis</div>
   <p>Scripts that assemble, from official sources, a reference table of the São Paulo State Court's first-instance structure: the origin code in the CNJ case number (<code>…8.26.OOOO</code>) for every forum, court units and their official CNJ codes (DataJud public API), court jurisdiction and its changes over time (TJSP historical records of each district), and yearly caseload and number of judges (CNJ <em>Justiça em Números</em>). Useful to define the set of courts among which a case is randomly assigned.</p>
 </div>
 
-<footer>Last updated: December 2026</footer>
+</main>
+<footer class="wrap">Last updated: December 2026</footer>
 </body>
 </html>

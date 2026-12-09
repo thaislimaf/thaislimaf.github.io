@@ -1,21 +1,39 @@
-/* Site acadêmico simples: texto, fonte serifada, sem enfeites */
-body { margin: 0 auto; max-width: 48rem; padding: 1.5rem 1rem 3rem;
-       font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
-       font-size: 1.05rem; line-height: 1.6; color: #1a1a1a; }
-a, a:visited { color: #1a1a1a; }
-a:hover { color: #334155; }
-nav { text-align: center; margin-bottom: 2.5rem; }
-nav a { margin: 0 0.75rem; text-transform: uppercase; text-decoration: none; letter-spacing: 0.04em; font-size: 0.95rem; }
-nav a.active { background: #334155; color: #fff; padding: 0.35rem 0.6rem; }
-h1 { font-size: 1.6rem; letter-spacing: 0.05em; text-transform: uppercase; margin: 0 0 1rem; }
-h2 { font-size: 1.2rem; margin: 2.2rem 0 0.8rem; border-bottom: 1px solid #e5e5e5; padding-bottom: 0.3rem; }
-.intro { display: flex; gap: 2rem; align-items: flex-start; }
-.intro img { width: 200px; height: 200px; object-fit: cover; flex-shrink: 0; }
-.intro p { margin-top: 0; }
-@media (max-width: 640px) { .intro { flex-direction: column; } }
+/* Layout inspirado no site de Laura Schiavon: faixa no topo com o nome
+   (Oswald) e texto sem serifa (Noto Sans, sucessora da Droid Sans).
+   A versão anterior (serifada, estilo Sigstad) está em style-anterior.css. */
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Noto+Sans:ital,wght@0,400;0,600;1,400&display=swap");
+:root { --faixa: #5f7d8c; --texto: #1f1f1f; --suave: #5b6770; }
+body { margin: 0; font-family: "Noto Sans", "Droid Sans", Arial, sans-serif;
+       font-size: 1rem; line-height: 1.65; color: var(--texto); }
+.wrap { max-width: 60rem; margin: 0 auto; padding: 0 1.5rem; }
+header.band { background: var(--faixa); color: #fff; }
+header.band .wrap { display: flex; justify-content: space-between; align-items: center;
+                    flex-wrap: wrap; padding-top: 1.6rem; padding-bottom: 1.6rem; }
+header.band .name { font-family: Oswald, sans-serif; font-size: 2rem; letter-spacing: 0.06em;
+                    text-transform: uppercase; color: #fff; text-decoration: none; }
+header.band nav a { font-family: Oswald, sans-serif; color: #fff; text-decoration: none;
+                    text-transform: uppercase; letter-spacing: 0.08em; margin-left: 1.4rem; font-size: 1rem; opacity: 0.85; }
+header.band nav a.active, header.band nav a:hover { opacity: 1; border-bottom: 2px solid #fff; }
+main.wrap { padding-top: 2.8rem; padding-bottom: 3.5rem; }
+a, a:visited { color: var(--faixa); }
+a:hover { color: #3d5561; }
+h1 { font-family: Oswald, sans-serif; font-weight: 500; font-size: 1.9rem; text-transform: uppercase;
+     letter-spacing: 0.05em; margin: 0 0 1.2rem; }
+h2 { font-family: Oswald, sans-serif; font-weight: 500; font-size: 1.3rem; text-transform: uppercase;
+     letter-spacing: 0.05em; color: var(--faixa); margin: 2.2rem 0 0.8rem; }
+.home { display: grid; grid-template-columns: 1fr 15rem; gap: 3rem; align-items: start; }
+.home .side img { width: 100%; display: block; margin-bottom: 1rem; }
+.home .side { font-size: 0.92rem; color: var(--suave); }
+.home .side strong { color: var(--texto); font-family: Oswald, sans-serif; font-weight: 500;
+                     text-transform: uppercase; letter-spacing: 0.05em; font-size: 1.05rem; }
+.home .bio p:first-child { margin-top: 0; }
+@media (max-width: 700px) { .home { grid-template-columns: 1fr; } header.band nav a { margin: 0 1rem 0 0; } }
 .item { margin-bottom: 1.4rem; }
-.item .title { font-weight: bold; }
-.item .meta { font-style: italic; color: #475569; }
+.item .title { font-weight: 600; }
+.item .meta { font-style: italic; color: var(--suave); }
 .item p { margin: 0.3rem 0 0; }
 code { font-family: Consolas, Monaco, monospace; font-size: 0.9em; }
-footer { margin-top: 3rem; font-size: 0.85rem; color: #64748b; text-align: center; }
+table.cv { border-collapse: collapse; width: 100%; }
+table.cv td { vertical-align: top; padding: 0.35rem 0; }
+table.cv td.year { width: 8.5rem; padding-right: 1rem; color: var(--suave); white-space: nowrap; }
+footer { border-top: 1px solid #e5e5e5; padding: 1.2rem 0 2rem; font-size: 0.85rem; color: var(--suave); }
