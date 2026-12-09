@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resources | Thaís Lima Felipe</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav><a href="./">Home</a><a href="research.html">Research</a><a class="active" href="resources.html">Resources</a></nav>
+
+<h1>Resources</h1>
+<p>Code I wrote for my own research that may be useful to others working with Brazilian court data. No personal data is distributed here.</p>
+
+<h2>Data collection</h2>
+
+<div class="item">
+  <div class="title"><a href="https://github.com/thaislimaf15-eng/tjsp-criminal">tjsp-criminal</a>: first-instance criminal cases from the São Paulo State Court</div>
+  <p>Collects first-instance criminal sentences (CJPG) and the case pages (CPOPG) of the São Paulo State Court (TJSP) by day and procedural class, stores the raw pages, and builds case-level and defendant-level datasets in Stata format: outcome by defendant (conviction, acquittal, dismissal), sentencing judge, sentence length, prison regime, case assignment type, hearings and docket entries. Includes cross-validation against the <code>juscraper</code> (Python) and <code>tjsp</code> (R) packages. Only the code is public; the collected data contain personal information and are not distributed.</p>
+</div>
+
+<h2>Court structure</h2>
+
+<div class="item">
+  <div class="title">São Paulo State Court: districts, forums and courts</div>
+  <div class="meta">Code available soon; dataset to be released upon completion of my dissertation</div>
+  <p>Scripts that assemble, from official sources, a reference table of the São Paulo State Court's first-instance structure: the origin code in the CNJ case number (<code>…8.26.OOOO</code>) for every forum, court units and their official CNJ codes (DataJud public API), court jurisdiction and its changes over time (TJSP historical records of each district), and yearly caseload and number of judges (CNJ <em>Justiça em Números</em>). Useful to define the set of courts among which a case is randomly assigned.</p>
+</div>
+
+<footer>Last updated: December 2026</footer>
+</body>
+</html>
